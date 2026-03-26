@@ -1,0 +1,195 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <!-- Back Button Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp"
+        android:gravity="center_vertical"
+        android:background="@color/container">
+
+        <ImageView
+            android:id="@+id/filter_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/baseline_arrow_back_24"
+            android:contentDescription="Filter"
+            android:padding="8dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:onClick="onBackPressed"/>
+
+        <TextView
+            android:id="@+id/back1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"/>
+    </LinearLayout>
+
+    <!-- Rent Type Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Book Now"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:textColor="@color/heading"
+        android:padding="5dp"/>
+
+    <RadioGroup
+        android:id="@+id/rentTypeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginLeft="10dp">
+
+            <RadioButton
+                android:id="@+id/perHour"
+                android:layout_width="wrap_content"
+                android:layout_height="20sp"
+                android:layout_marginTop="2dp"
+                android:text="Per Hour"
+                android:layout_marginRight="15dp"/>
+
+            <RadioButton
+                android:id="@+id/perDay"
+                android:layout_width="wrap_content"
+                android:layout_height="20sp"
+                android:layout_marginTop="2dp"
+                android:text="Per Day" />
+
+            <RadioButton
+                android:id="@+id/perWeek"
+                android:layout_width="wrap_content"
+                android:layout_height="20sp"
+                android:layout_marginTop="2dp"
+                android:text="Per Week"
+                android:layout_marginRight="10dp"/>
+
+            <RadioButton
+                android:id="@+id/perMonth"
+                android:layout_width="wrap_content"
+                android:layout_height="20sp"
+                android:layout_marginTop="2dp"
+                android:text="Per Month" />
+    </RadioGroup>
+
+    <!-- Duration Input Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Duration"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/durationInput"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter duration (e.g., hours, days)"
+        android:inputType="number"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp"
+        android:layout_gravity="center"
+        android:background="@drawable/editsearchbar"
+        android:padding="12dp"
+        android:contentDescription="Input field for duration in hours or days"
+        android:imeOptions="actionDone"/>
+
+    <!-- Payment Panel Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Payment Info"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/userEmail"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:layout_gravity="center"
+        android:background="@drawable/editsearchbar"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/cardHolder"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="Card Holder Name"
+        android:inputType="textPersonName"
+        android:layout_gravity="center"
+        android:background="@drawable/editsearchbar"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/cardNumber"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="Card Number"
+        android:inputType="number"
+        android:layout_gravity="center"
+        android:background="@drawable/editsearchbar"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/expiryDate"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="Expiry Date (MM/YY)"
+        android:inputType="date"
+        android:layout_gravity="center"
+        android:background="@drawable/editsearchbar"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/cvv"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:hint="CVV"
+        android:inputType="numberPassword"
+        android:maxLength="3"
+        android:layout_gravity="center"
+        android:background="@drawable/editsearchbar"
+        android:padding="10dp"
+        android:layout_marginBottom="5dp"/>
+
+    <TextView
+        android:id="@+id/totalAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Amount: Rs. 0"
+        android:textSize="20sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:padding="8dp"
+        android:layout_marginLeft="14dp"/>
+
+    <Button
+        android:id="@+id/payButton"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/btn"
+        android:padding="12dp"
+        android:text="Pay Now"
+        android:layout_gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="18sp" />
+</LinearLayout>
